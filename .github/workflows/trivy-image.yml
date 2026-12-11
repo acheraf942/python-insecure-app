@@ -30,6 +30,7 @@ jobs:
           format: "sarif"
           output: "trivy-image-results.sarif"
           severity: "HIGH,CRITICAL"
+          limit-severities-for-sarif: true # Sans cette option, le format SARIF ignore le filtre de sévérité
           exit-code: "1" # Quality Gate bloquante si une faille HIGH/CRITICAL corrigeable est présente
           ignore-unfixed: true
 
