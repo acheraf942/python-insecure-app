@@ -7,3 +7,10 @@
 # Date d'expiration de l'exception : 2026-12-31
 # Revue par : Security Champion ESIEA
 CVE-2021-33503
+
+# CVE-2025-47273 : Path Traversal dans setuptools 70.3.0
+# Justification AppSec : copie embarquée par l'image de base Google Distroless (python3.13-venv).
+# setuptools n'est jamais importé ni exécuté par l'application au runtime (Reachability nulle).
+# Date d'expiration de l'exception : 2026-12-31
+# Revue par : Security Champion ESIEA
+CVE-2025-47273
